@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-gray-950 text-gray-100;
+}
+
+/* Generic card style for voyage cards, using Tailwind utility classes */
+.voyage-card {
+  @apply p-4 rounded-lg transition bg-gray-900 text-gray-100 hover:bg-gray-800;
+}
+
+.navigation {
+  @apply flex gap-4 mb-4 text-blue-400;
+}
+
+.u-card {
+  background-color: #18181b;
+  color: #f3f4f6;
+}
